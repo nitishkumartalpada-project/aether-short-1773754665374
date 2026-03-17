@@ -1,0 +1,15 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:7
+#EXT-X-MEDIA-SEQUENCE:0
+#EXTINF:6.866667,
+fileSequence0.ts
+#EXTINF:5.666667,
+fileSequence1.ts
+#EXTINF:6.066667,
+fileSequence2.ts
+#EXTINF:6.033333,
+fileSequence3.ts
+#EXTINF:3.800000,
+fileSequence4.ts
+#EXT-X-ENDLIST
